@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biodata - PaperCall</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#00315A',
+                        secondary: '#FF5A00',
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="font-inter bg-gray-50">
+
+    <!-- Navbar -->
+    <header class="sticky top-0 z-50 bg-white border-b border-gray-200 shadow-sm">
+        <nav class="container mx-auto px-6 lg:px-16 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center gap-8">
+                    <img src="images/logo.jpg" alt="PaperCall Logo" class="w-36 h-auto">
+                    <ul class="hidden lg:flex items-center gap-6">
+                        <a href="index.html"
+                                class="text-primary font-medium hover:text-secondary transition">Home</a>
+                        <a href="biodata.html"
+                                class="text-secondary font-medium border-b-2 border-secondary">Biodata</a>
+                        <a href="contact_us.html"
+                                class="text-primary font-medium hover:text-secondary transition">Contact</a>
+                        <a href="posts.html"
+                                class="text-primary font-medium hover:text-secondary transition">Posts</a>
+                        <a href="freepage.html"
+                                class="text-primary font-medium hover:text-secondary transition">Gallery</a>
+                    </ul>
+                </div>
+
+                <button id="mobile-menu-btn" class="lg:hidden flex flex-col gap-1.5">
+                    <span class="w-6 h-0.5 bg-gray-800"></span>
+                    <span class="w-6 h-0.5 bg-gray-800"></span>
+                    <span class="w-6 h-0.5 bg-gray-800"></span>
+                </button>
+            </div>
+
+            <div id="mobile-menu" class="hidden lg:hidden mt-4 pb-4 border-t">
+                <ul class="flex flex-col gap-3 mt-4">
+                    <li><a href="index.html" class="block py-2">Home</a></li>
+                    <li><a href="biodata.html" class="block py-2 text-secondary font-semibold">Biodata</a></li>
+                    <li><a href="contact_us.html" class="block py-2">Contact</a></li>
+                    <li><a href="posts.html" class="block py-2">Posts</a></li>
+                    <li><a href="freepage.html" class="block py-2">Gallery</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="bg-gradient-to-r from-primary to-blue-900 text-white py-16">
+        <div class="container mx-auto px-6 text-center">
+            <h1 class="text-4xl lg:text-5xl font-bold mb-4">Personal Biodata</h1>
+            <p class="text-xl text-blue-100">Get to know me better</p>
+        </div>
+    </section>
+
+    <section class="py-16">
+        <div class="container mx-auto px-6 lg:px-16">
+            <div class="max-w-4xl mx-auto">
+
+                <div class="bg-white rounded-2xl shadow-2xl overflow-hidden mb-8">
+                    <div class="md:flex">
+                        
+                        <div
+                            class="md:w-1/3 bg-gradient-to-br from-primary to-blue-900 p-8 flex items-center justify-center">
+                            
+                            <img src="images/WIN_20250122_13_06_33_Pro.jpg" alt="Your Name" class="w-48 h-48 rounded-full object-cover shadow-xl">
+                        
+                        </div>
+
+                        <div class="md:w-2/3 p-8">
+                            <h2 class="text-3xl font-bold text-gray-800 mb-6">Personal Information</h2>
+
+                            <div class="space-y-4">
+                                <div class="flex items-start">
+                                    <div class="w-32 font-semibold text-gray-600">Name :</div>
+                                    <div class="flex-1 text-gray-800">Suardin Gea</div>
+                                </div>
+
+                                <div class="flex items-start">
+                                    <div class="w-32 font-semibold text-gray-600">Student ID :</div>
+                                    <div class="flex-1 text-gray-800">2481006</div>
+                                </div>
+
+                                <div class="flex items-start">
+                                    <div class="w-32 font-semibold text-gray-600">Faculty:</div>
+                                    <div class="flex-1 text-gray-800">Faculty of Information Technology</div>
+                                </div>
+
+                                <div class="flex items-start">
+                                    <div class="w-32 font-semibold text-gray-600">Major:</div>
+                                    <div class="flex-1 text-gray-800">Information Technology</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hobbies Section -->
+                <div class="bg-white rounded-2xl shadow-xl p-8 mb-8">
+                    <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center gap-3">Hobbies</h2>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                        <div
+                            class="relative bg-gradient-to-br from-blue-50 to-blue-100 rounded-xl text-center transform hover:scale-105 transition duration-300 overflow-hidden h-32">
+                            <img src="images/OIP.webp" alt="Coding" class="w-full h-full object-cover">
+                            <div class="absolute bottom-0 left-0 right-0 bg-black bg-opacity-50 py-2">
+                                <div class="font-semibold text-white">Coding</div>
+                            </div>
+                        </div>
+                        <div
+                            class="relative bg-gradient-to-br from-blue-50 to-blue-100 rounded-xl text-center transform hover:scale-105 transition duration-300 overflow-hidden h-32">
+                            <img src="images/OIP (1).webp" alt="Coding" class="w-full h-full object-cover">
+                            <div class="absolute bottom-0 left-0 right-0 bg-black bg-opacity-50 py-2">
+                                <div class="font-semibold text-white">Reading</div>
+                            </div>
+                        </div>
+                        <div
+                            class="relative bg-gradient-to-br from-blue-50 to-blue-100 rounded-xl text-center transform hover:scale-105 transition duration-300 overflow-hidden h-32">
+                            <img src="images/download.webp" alt="Coding" class="w-full h-full object-cover">
+                            <div class="absolute bottom-0 left-0 right-0 bg-black bg-opacity-50 py-2">
+                                <div class="font-semibold text-white">Badminton</div>
+                            </div>
+                        </div>
+                        <div
+                            class="relative bg-gradient-to-br from-blue-50 to-blue-100 rounded-xl text-center transform hover:scale-105 transition duration-300 overflow-hidden h-32">
+                            <img src="images/OIP (2).webp" alt="Coding" class="w-full h-full object-cover">
+                            <div class="absolute bottom-0 left-0 right-0 bg-black bg-opacity-50 py-2">
+                                <div class="font-semibold text-white">Music</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-xl p-8 mb-8">
+                    <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center gap-3">Skills</h2>
+                    <div class="space-y-4">
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span class="text-gray-700 font-semibold">HTML & CSS</span>
+                                <span class="text-primary font-semibold">90%</span>
+                            </div>
+                            <div class="w-full bg-gray-200 rounded-full h-3">
+                                <div class="bg-gradient-to-r from-primary to-blue-900 h-3 rounded-full transition-all duration-1000"
+                                    style="width: 90%"></div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span class="text-gray-700 font-semibold">JavaScript</span>
+                                <span class="text-primary font-semibold">75%</span>
+                            </div>
+                            <div class="w-full bg-gray-200 rounded-full h-3">
+                                <div class="bg-gradient-to-r from-primary to-blue-900 h-3 rounded-full transition-all duration-1000"
+                                    style="width: 75%"></div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span class="text-gray-700 font-semibold">Tailwind CSS</span>
+                                <span class="text-primary font-semibold">80%</span>
+                            </div>
+                            <div class="w-full bg-gray-200 rounded-full h-3">
+                                <div class="bg-gradient-to-r from-primary to-blue-900 h-3 rounded-full transition-all duration-1000"
+                                    style="width: 80%"></div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span class="text-gray-700 font-semibold">Problem Solving</span>
+                                <span class="text-primary font-semibold">85%</span>
+                            </div>
+                            <div class="w-full bg-gray-200 rounded-full h-3">
+                                <div class="bg-gradient-to-r from-primary to-blue-900 h-3 rounded-full transition-all duration-1000"
+                                    style="width: 85%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-gradient-to-br from-primary to-blue-900 text-white rounded-2xl shadow-xl p-8">
+                    <h2 class="text-2xl font-bold mb-6 flex items-center gap-3">    My Experience in This Class</h2>
+                    <div
+                        class="bg-white bg-opacity-10 backdrop-blur-sm rounded-xl p-6 border border-white border-opacity-20">
+                        <p class="text-lg leading-relaxed mb-4">
+                            "During this Computer Application course, I learned a lot about web development.
+                            The most memorable experience was learning to create responsive websites with Tailwind CSS."
+                        </p>
+                        <p class="text-lg leading-relaxed mb-4">
+                            "At first, I found it challenging to understand CSS frameworks and JavaScript validation,
+                            but through continuous practice and hands-on projects, I gradually became more confident."
+                        </p>
+                        <p class="text-lg leading-relaxed">
+                            "This course has changed my perspective on web development. I now appreciate the importance
+                            of responsive design and user experience. I'm excited to continue learning and building
+                            more projects in the future."
+                        </p>
+                        <div class="mt-6 pt-6 border-t border-white border-opacity-20">
+                            <p class="font-semibold text-yellow-300">What I enjoyed most:</p>
+                            <ul class="list-disc list-inside mt-2 space-y-1">
+                                <li>Learning Tailwind CSS utilities</li>
+                                <li>Building responsive layouts</li>
+                                <li>Working with JavaScript APIs</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary py-6">
+        <div class="container mx-auto px-6 lg:px-16">
+            <div class="flex flex-col lg:flex-row items-center justify-between gap-6">
+                <div class="flex items-center gap-3">
+                    <p class="text-white text-sm">© This Website was created By Suardin Gea</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Mobile Menu Toggle
+        document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+
+        // Close mobile menu when clicking outside
+        document.addEventListener('click', (e) => {
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+
+            if (!mobileMenuBtn.contains(e.target) && !mobileMenu.contains(e.target)) {
+                mobileMenu.classList.add('hidden');
+            }
+        });
+
+        // Close mobile menu on window resize
+        window.addEventListener('resize', () => {
+            if (window.innerWidth >= 1024) {
+                document.getElementById('mobile-menu').classList.add('hidden');
+            }
+        });
+
+        // Animate skill bars on scroll
+        const observerOptions = {
+            threshold: 0.5,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe all sections for animation
+        document.querySelectorAll('.bg-white, .bg-gradient-to-br').forEach((section) => {
+            section.style.opacity = '0';
+            section.style.transform = 'translateY(20px)';
+            section.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(section);
+        });
+    </script>
+
+</body>
+
+</html>

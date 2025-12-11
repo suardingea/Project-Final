@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - PaperCall</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#00315A',
+                        secondary: '#FF5A00',
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="font-inter bg-gray-50">
+
+    <header class="sticky top-0 z-50 bg-white border-b border-gray-200 shadow-sm">
+        <nav class="container mx-auto px-6 lg:px-16 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center gap-8">
+                    <img src="images/logo.jpg" alt="PaperCall Logo" class="w-36 h-auto">
+                    <ul class="hidden lg:flex items-center gap-6">
+                        <li><a href="index.html"
+                                class="text-primary font-medium hover:text-secondary transition">Home</a></li>
+                        <li><a href="biodata.html"
+                                class="text-primary font-medium hover:text-secondary transition">Biodata</a></li>
+                        <li><a href="contact_us.html"
+                                class="text-secondary font-medium border-b-2 border-secondary">Contact</a></li>
+                        <li><a href="posts.html"
+                                class="text-primary font-medium hover:text-secondary transition">Posts</a></li>
+                        <li><a href="freepage.html"
+                                class="text-primary font-medium hover:text-secondary transition">Gallery</a></li>
+                    </ul>
+                </div>
+
+                <button id="mobile-menu-btn" class="lg:hidden flex flex-col gap-1.5">
+                    <span class="w-6 h-0.5 bg-gray-800"></span>
+                    <span class="w-6 h-0.5 bg-gray-800"></span>
+                    <span class="w-6 h-0.5 bg-gray-800"></span>
+                </button>
+            </div>
+
+            <div id="mobile-menu" class="hidden lg:hidden mt-4 pb-4 border-t">
+                <ul class="flex flex-col gap-3 mt-4">
+                    <li><a href="index.html" class="block py-2">Home</a></li>
+                    <li><a href="biodata.html" class="block py-2">Biodata</a></li>
+                    <li><a href="contact_us.html" class="block py-2 text-secondary font-semibold">Contact</a></li>
+                    <li><a href="posts.html" class="block py-2">Posts</a></li>
+                    <li><a href="freepage.html" class="block py-2">Gallery</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <section class="bg-gradient-to-r from-primary to-blue-900 text-white py-16">
+        <div class="container mx-auto px-6 text-center">
+            <h1 class="text-4xl lg:text-5xl font-bold mb-4">Student Registration</h1>
+            <p class="text-xl text-blue-100">Fill out the form below to register</p>
+        </div>
+    </section>
+
+    <section class="py-16">
+        <div class="container mx-auto px-6 lg:px-16">
+            <div class="max-w-3xl mx-auto">
+                
+                <div id="success-message"
+                    class="hidden bg-green-100 border-l-4 border-green-500 text-green-700 px-6 py-4 rounded-lg mb-6 shadow-lg">
+                    <div class="flex items-center gap-3">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd"
+                                d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                                clip-rule="evenodd"></path>
+                        </svg>
+                        <div>
+                            <p class="font-bold">Registration Successful!</p>
+                            <p class="text-sm">Your information has been submitted successfully.</p>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="bg-white rounded-2xl shadow-2xl p-8">
+                    <h2 class="text-2xl font-bold text-primary mb-6">Registration Form</h2>
+
+                    <form id="registration-form" class="space-y-6">
+                        
+                        <div>
+                            <label for="fullName" class="block text-sm font-semibold text-gray-700 mb-2">
+                                Full Name <span class="text-red-500">*</span>
+                            </label>
+                            <input type="text" id="fullName" name="fullName"
+                                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-secondary focus:border-transparent transition"
+                                placeholder="Suardin Gea">
+                            <p id="fullName-error" class="hidden text-red-500 text-sm mt-1"></p>
+                        </div>
+
+                       
+                        <div>
+                            <label for="studentId" class="block text-sm font-semibold text-gray-700 mb-2">
+                                Student ID (NIM) <span class="text-red-500">*</span>
+                            </label>
+                            <input type="text" id="studentId" name="studentId"
+                                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-secondary focus:border-transparent transition"
+                                placeholder="2481***">
+                            <p id="studentId-error" class="hidden text-red-500 text-sm mt-1"></p>
+                        </div>
+
+                        
+                        <div>
+                            <label for="email" class="block text-sm font-semibold text-gray-700 mb-2">
+                                Email Address <span class="text-red-500">*</span>
+                            </label>
+                            <input type="email" id="email" name="email"
+                                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-secondary focus:border-transparent transition"
+                                placeholder="Suardingea993@gmail.com">
+                            <p id="email-error" class="hidden text-red-500 text-sm mt-1"></p>
+                        </div>
+
+                       
+                        <div>
+                            <label for="faculty" class="block text-sm font-semibold text-gray-700 mb-2">
+                                Faculty/Major <span class="text-red-500">*</span>
+                            </label>
+                            <select id="faculty" name="faculty"
+                                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-secondary focus:border-transparent transition">
+                                <option value="">Select your faculty</option>
+                                <option value="FTI">Faculty of Information Technology</option>
+                                <option value="FE">Faculty of Economics</option>
+                                <option value="FT">Faculty of Theology</option>
+                                <option value="FKG">Faculty of Nursing</option>
+                            </select>
+                            <p id="faculty-error" class="hidden text-red-500 text-sm mt-1"></p>
+                        </div>
+
+                        
+                        <div>
+                            <label for="dob" class="block text-sm font-semibold text-gray-700 mb-2">
+                                Date of Birth <span class="text-red-500">*</span>
+                            </label>
+                            <input type="date" id="dob" name="dob"
+                                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-secondary focus:border-transparent transition">
+                            <p id="dob-error" class="hidden text-red-500 text-sm mt-1"></p>
+                        </div>
+
+                        
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-700 mb-3">
+                                Gender <span class="text-red-500">*</span>
+                            </label>
+                            <div class="flex gap-6">
+                                <label class="flex items-center cursor-pointer">
+                                    <input type="radio" name="gender" value="Male"
+                                        class="w-5 h-5 text-secondary focus:ring-2 focus:ring-secondary">
+                                    <span class="ml-2 text-gray-700">Male</span>
+                                </label>
+                                <label class="flex items-center cursor-pointer">
+                                    <input type="radio" name="gender" value="Female"
+                                        class="w-5 h-5 text-secondary focus:ring-2 focus:ring-secondary">
+                                    <span class="ml-2 text-gray-700">Female</span>
+                                </label>
+                            </div>
+                            <p id="gender-error" class="hidden text-red-500 text-sm mt-1"></p>
+                        </div>
+
+                        
+                        <div>
+                            <label for="address" class="block text-sm font-semibold text-gray-700 mb-2">
+                                Address <span class="text-red-500">*</span>
+                            </label>
+                            <textarea id="address" name="address" rows="4"
+                                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-secondary focus:border-transparent transition resize-none"
+                                placeholder="Universitas Advent Indonesia"></textarea>
+                            <p id="address-error" class="hidden text-red-500 text-sm mt-1"></p>
+                        </div>
+
+                       
+                        <div>
+                            <label for="phone" class="block text-sm font-semibold text-gray-700 mb-2">
+                                Phone Number <span class="text-red-500">*</span>
+                            </label>
+                            <input type="tel" id="phone" name="phone"
+                                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-secondary focus:border-transparent transition"
+                                placeholder="0823********">
+                            <p id="phone-error" class="hidden text-red-500 text-sm mt-1"></p>
+                        </div>
+
+                        <!-- Submit Button -->
+                        <button type="submit"
+                            class="w-full bg-gradient-to-r from-secondary to-orange-600 text-white py-4 rounded-full font-bold text-lg hover:from-orange-600 hover:to-secondary transition duration-300 transform hover:scale-105 shadow-lg">
+                            Submit Registration
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary py-6">
+        <div class="container mx-auto px-6 lg:px-16">
+            <div class="flex flex-col lg:flex-row items-center justify-between gap-6">
+                <div class="flex items-center gap-3">
+                    <p class="text-white text-sm">© This Website was created By Suardin Gea</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu
+        document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+
+        // Form Validation
+        const form = document.getElementById('registration-form');
+        const successMessage = document.getElementById('success-message');
+
+        form.addEventListener('submit', function (e) {
+            e.preventDefault();
+
+            const errorElements = document.querySelectorAll('[id$="-error"]');
+            errorElements.forEach(el => {
+                el.classList.add('hidden');
+                el.textContent = '';
+            });
+
+            successMessage.classList.add('hidden');
+            let isValid = true;
+
+            // Validate Full Name
+            const fullName = document.getElementById('fullName').value.trim();
+            if (fullName === '') {
+                showError('fullName', 'Full name is required');
+                isValid = false;
+            }
+
+            // Validate Student ID
+            const studentId = document.getElementById('studentId').value.trim();
+            if (studentId === '') {
+                showError('studentId', 'Student ID is required');
+                isValid = false;
+            }
+
+            // Validate Email
+            const email = document.getElementById('email').value.trim();
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (email === '') {
+                showError('email', 'Email address is required');
+                isValid = false;
+            } else if (!emailRegex.test(email)) {
+                showError('email', 'Please enter a valid email address');
+                isValid = false;
+            }
+
+            // Validate Faculty
+            const faculty = document.getElementById('faculty').value;
+            if (faculty === '') {
+                showError('faculty', 'Please select your faculty');
+                isValid = false;
+            }
+
+            // Validate DOB
+            const dob = document.getElementById('dob').value;
+            if (dob === '') {
+                showError('dob', 'Date of birth is required');
+                isValid = false;
+            }
+
+            // Validate Gender
+            const gender = document.querySelector('input[name="gender"]:checked');
+            if (!gender) {
+                showError('gender', 'Please select your gender');
+                isValid = false;
+            }
+
+            // Validate Address
+            const address = document.getElementById('address').value.trim();
+            if (address === '') {
+                showError('address', 'Address is required');
+                isValid = false;
+            }
+
+            // Validate Phone
+            const phone = document.getElementById('phone').value.trim();
+            const phoneRegex = /^[0-9]+$/;
+            if (phone === '') {
+                showError('phone', 'Phone number is required');
+                isValid = false;
+            } else if (!phoneRegex.test(phone)) {
+                showError('phone', 'Phone number must contain only numbers');
+                isValid = false;
+            } else if (phone.length < 10) {
+                showError('phone', 'Phone number must be at least 10 digits');
+                isValid = false;
+            }
+
+            if (isValid) {
+                successMessage.classList.remove('hidden');
+                form.reset();
+                successMessage.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                setTimeout(() => successMessage.classList.add('hidden'), 5000);
+            }
+        });
+
+        function showError(fieldId, message) {
+            const errorElement = document.getElementById(fieldId + '-error');
+            errorElement.textContent = message;
+            errorElement.classList.remove('hidden');
+
+            const input = document.getElementById(fieldId);
+            if (input) {
+                input.classList.add('border-red-500');
+                input.classList.remove('border-gray-300');
+            }
+        }
+
+        // Remove error on input
+        const inputs = form.querySelectorAll('input, select, textarea');
+        inputs.forEach(input => {
+            input.addEventListener('input', function () {
+                const errorElement = document.getElementById(this.id + '-error');
+                if (errorElement) errorElement.classList.add('hidden');
+                this.classList.remove('border-red-500');
+                this.classList.add('border-gray-300');
+            });
+        });
+    </script>
+</body>
+
+</html>
