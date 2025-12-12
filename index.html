@@ -7,13 +7,12 @@
     <title>PaperCall</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
-        // Konfigurasi Kustom Tailwind
         tailwind.config = {
             theme: {
                 extend: {
                     colors: {
-                        primary: '#00315A', // Warna Biru Gelap
-                        secondary: '#FF5A00', // Warna Oranye/Aksen
+                        primary: '#00315A',
+                        secondary: '#FF5A00',
                     },
                     fontFamily: {
                         inter: ['Inter', 'sans-serif'],
@@ -53,14 +52,14 @@
                 <div class="flex items-center gap-8">
                     <img class="w-36 h-auto" src="images/logo.jpg" alt="PaperCall Logo">
                     <ul class="hidden lg:flex items-center gap-6">
-                        <a href="index.html" class="text-secondary font-medium border-b-2 border-secondary">Home</a>
-                        <a href="biodata.html"
-                            class="text-primary font-medium hover:text-secondary transition">Biodata</a>
-                        <a href="contact_us.html"
-                            class="text-primary font-medium hover:text-secondary transition">Contact</a>
-                        <a href="posts.html" class="text-primary font-medium hover:text-secondary transition">Posts</a>
-                        <a href="freepage.html"
-                            class="text-primary font-medium hover:text-secondary transition">Gallery</a>
+                        <a href="index.html" class="block py-2 text-secondary font-semibold">Home</a>
+                        <a href="biodata.html" class="block py-2 text-primary hover:text-secondary">Biodata</a>
+                        <a href="contact_us.html" class="block py-2 text-primary hover:text-secondary">Contact</a>
+                        <a href="posts.html" class="block py-2 text-primary hover:text-secondary">Posts</a>
+                        <a href="freepage.html" class="block py-2 text-primary hover:text-secondary">Gallery</a>
+                        <a href="https://fti.unai.edu" target="_blank" class="block py-2 text-primary hover:text-secondary">FTI UNAI</a>                    
+                        <a href="https://unai.edu" target="_blank" class="block py-2 text-primary hover:text-secondary">UNAI Website</a>
+
                     </ul>
                 </div>
 
